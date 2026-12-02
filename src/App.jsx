@@ -283,7 +283,7 @@ function App() {
                 <article className="card info">
                   <div className="icon" aria-hidden="true">👗</div>
                   <h3>What to Wear</h3>
-                  <p>Anything of these: Blue, Red, Green, Yellow, Violet :D</p>
+                  <p>Any of these: Blue, Red, Green, Yellow, Violet :D</p>
                 </article>
               </div>
             </section>
