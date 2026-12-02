@@ -5,7 +5,7 @@ const RSVP_ENDPOINT = import.meta.env.VITE_RSVP_ENDPOINT?.trim()
 
 const EVENT_MONTH = 11 // December (0-indexed)
 const EVENT_DAY = 25
-const EVENT_HOUR = 10
+const EVENT_HOUR = 11
 const SECTIONS = [
   { id: 'event', label: 'Event', icon: '🎄' },
   { id: 'rsvp', label: 'RSVP', icon: '✉️' },
@@ -102,7 +102,7 @@ function downloadCalendar() {
     `DTSTAMP:${fmt(new Date())}`,
     `DTSTART:${fmt(t)}`,
     `DTEND:${fmt(end)}`,
-    'SUMMARY:Have a Holly Jolly Ramiro Reunion Christmas',
+    'SUMMARY:Have a Holly Jolly Ramiro Reunion Christmas Party!',
     'DESCRIPTION:Ramiro family reunion Christmas celebration!',
     'END:VEVENT',
     'END:VCALENDAR',
@@ -197,7 +197,7 @@ function App() {
         <div className="hero-content">
           <p className="eyebrow">🎄 You're Invited 🎄</p>
           <h1>
-            Have a <span className="holly">Holly Jolly</span> Ramiro Reunion Christmas
+            Have a <span className="holly">Holly Jolly</span> Ramiro Reunion Christmas Party!
           </h1>
           <p className="date-pill">📅 December 25 &nbsp;•&nbsp; 🕙 11:00 AM</p>
           <button className="btn hero-rsvp" onClick={() => selectSection('rsvp')}>
@@ -249,9 +249,7 @@ function App() {
                   </div>
                 ))}
               </div>
-              <button className="btn btn-secondary" onClick={downloadCalendar}>
-                <span aria-hidden="true">＋</span> Add to my calendar
-              </button>
+              
               <a
                 className="btn poster-download"
                 href="/ramiro-christmas-invitation.svg"
@@ -275,7 +273,7 @@ function App() {
                 <article className="card info">
                   <div className="icon" aria-hidden="true">🗓️</div>
                   <h3>When</h3>
-                  <p>December 25, 10:00 AM</p>
+                  <p>December 25, 11:00 AM</p>
                 </article>
                 <article className="card info">
                   <div className="icon" aria-hidden="true">🎁</div>
@@ -313,15 +311,6 @@ function App() {
               {/* <fieldset className="field rsvp-fieldset">
 
               </fieldset> */}
-              <label className="field">
-                <span>Message (optional)</span>
-                <textarea
-                  rows="4"
-                  value={rsvpNote}
-                  onChange={(event) => setRsvpNote(event.target.value)}
-                  placeholder="Add a note or event recommendation for the family"
-                />
-              </label>
               <button type="submit" className="btn" disabled={submitting}>
                 {submitting ? 'Sending…' : 'Send RSVP'}
               </button>
@@ -370,9 +359,9 @@ function App() {
                   Open in Google Maps <span aria-hidden="true">↗</span>
                 </a>
               </div>
-              <div className="map-frame">
+              <div className="map-frame interactive-map">
                 <iframe
-                  title="Google Maps Street View for the reunion location"
+                  title="Interactive Google Maps Street View for the reunion location"
                   src="https://www.google.com/maps/embed?pb=!4v1794662950201!6m8!1m7!1s55n1VWzkVF2Ij2F7drRb6A!2m2!1d13.96345277790822!2d121.652011909449!3f310.76616545764193!4f19.336956330118213!5f0.7820865974627469"
                   allowFullScreen
                   loading="lazy"
@@ -380,14 +369,24 @@ function App() {
                 />
               </div>
             </div>
+            <section className="landmark-guide" aria-labelledby="landmarks-title">
+              <h3 id="landmarks-title">Nearby landmarks to help guide your way</h3>
+              <figure className="map-frame landmark-map">
+                <img
+                  src="/location-map-guide.png"
+                  alt="Map guide showing the reunion area in Talipan, Pagbilao, and nearby landmarks"
+                />
+                <figcaption>🎄 Use these familiar places to find your way</figcaption>
+              </figure>
+            </section>
           </section>
         )}
       </main>
 
       <footer>
         <span aria-hidden="true">✦</span>
-        <p>Made with love for the holidays</p>
-        <strong>From the Ramiro Family</strong>
+        <p>Made with love for the holidays <strong>from Ramiro Family</strong></p>
+        
         <span aria-hidden="true">✦</span>
       </footer>
     </div>

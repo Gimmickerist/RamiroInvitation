@@ -500,11 +500,23 @@
 
 .map-frame {
   width: 100%;
-  aspect-ratio: 16 / 10;
   overflow: hidden;
+  margin: 0;
+  border: 3px solid var(--gold);
   border-radius: 18px;
-  background: var(--blue-50);
-  box-shadow: 0 8px 22px rgba(7, 37, 82, 0.14);
+  background: var(--blue-900);
+  box-shadow: 0 8px 22px rgba(7, 37, 82, 0.2);
+}
+
+.map-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.interactive-map {
+  aspect-ratio: 16 / 10;
 }
 
 .map-frame iframe {
@@ -512,6 +524,32 @@
   width: 100%;
   height: 100%;
   border: 0;
+}
+
+.map-frame figcaption {
+  padding: 11px 14px;
+  color: #fff;
+  font-weight: 800;
+  text-align: center;
+}
+
+.landmark-guide {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.landmark-guide h3 {
+  margin: 0;
+  color: var(--blue-700);
+  font-family: var(--heading);
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  text-align: center;
+}
+
+.landmark-map {
+  width: min(100%, 560px);
 }
 
 footer {
@@ -665,7 +703,7 @@ footer span {
   }
 
   .map-frame {
-    aspect-ratio: 16 / 10;
+    width: 100%;
   }
 }
 
