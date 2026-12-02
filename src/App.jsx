@@ -285,7 +285,7 @@ function App() {
                 <article className="card info">
                   <div className="icon" aria-hidden="true">👗</div>
                   <h3>What to Wear</h3>
-                  <p>Anything you are comfortable wearing :D</p>
+                  <p>Anything of these: Blue, Red, Green, Yellow, Violet :D</p>
                 </article>
               </div>
             </section>
@@ -296,31 +296,20 @@ function App() {
           <section className="card rsvp" aria-labelledby="rsvp-title">
             <div className="section-heading">
               <p className="section-kicker">Let us know</p>
-              <h2 id="rsvp-title">RSVP</h2>
+              <h2 id="rsvp-title">Attendees</h2>
             </div>
             <form className="rsvp-form" onSubmit={handleSubmit}>
               <label className="field">
-                <span>Name</span>
+                <span>Names of attendees</span>
                 <input
                   type="text"
                   value={rsvpName}
                   onChange={(event) => setRsvpName(event.target.value)}
-                  placeholder="Your name"
+                  placeholder="Names of attendees"
                   required
                 />
               </label>
-              <label className="field">
-                <span>How many will attend?</span>
-                <input
-                  type="number"
-                  min="1"
-                  max="20"
-                  value={attendingCount}
-                  onChange={(event) => setAttendingCount(event.target.value)}
-                  placeholder="1"
-                  required
-                />
-              </label>
+              
               {/* <fieldset className="field rsvp-fieldset">
 
               </fieldset> */}
