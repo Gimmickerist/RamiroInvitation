@@ -334,7 +334,7 @@ function App() {
             <p className="section-kicker">A message from our family</p>
             <h2 id="welcome-title">Maligayang Pasko!</h2>
             <p className="welcome-copy">
-              Maligayang pasko sa inyong lahat! Malugod naming ipagpapatuloy ang tradisyon ng pagkakaroon ng reunion tuwing ika 25 ng Disyembre. Kaya't inaanyayahan namin kayong lahat na makisaya sa aming Christmas Reunion. Huwag kalimutang magdala ng inyong mga regalo at maghanda para sa isang masayang pagtitipon kasama ang buong pamilya.
+              Maligayang pasko sa inyong lahat! Malugod nating ipagpapatuloy ang tradisyon ng pagkakaroon ng reunion tuwing ika 25 ng Disyembre. Kaya't inaanyayahan namin kayong lahat na makisaya sa aming Christmas Reunion. Huwag kalimutang maghanda para sa isang masayang pagtitipon kasama ang buong pamilya.
             </p>
           </section>
         )}
