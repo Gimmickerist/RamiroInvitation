@@ -199,7 +199,7 @@ function App() {
           <h1>
             Have a <span className="holly">Holly Jolly</span> Ramiro Reunion Christmas
           </h1>
-          <p className="date-pill">📅 December 25 &nbsp;•&nbsp; 🕙 10:00 AM</p>
+          <p className="date-pill">📅 December 25 &nbsp;•&nbsp; 🕙 11:00 AM</p>
           <button className="btn hero-rsvp" onClick={() => selectSection('rsvp')}>
             RSVP now <span aria-hidden="true">↓</span>
           </button>
@@ -252,6 +252,13 @@ function App() {
               <button className="btn btn-secondary" onClick={downloadCalendar}>
                 <span aria-hidden="true">＋</span> Add to my calendar
               </button>
+              <a
+                className="btn poster-download"
+                href="/ramiro-christmas-invitation.svg"
+                download="ramiro-christmas-invitation.svg"
+              >
+                <span aria-hidden="true">✦</span> Download invitation poster
+              </a>
             </section>
 
             <section className="details-section" aria-labelledby="details-title">
@@ -263,7 +270,7 @@ function App() {
                 <article className="card info">
                   <div className="icon" aria-hidden="true">🎨</div>
                   <h3>Theme</h3>
-                  <p>Placeholder</p>
+                  <p>Happy Merry Christmas!</p>
                 </article>
                 <article className="card info">
                   <div className="icon" aria-hidden="true">🗓️</div>
@@ -273,12 +280,12 @@ function App() {
                 <article className="card info">
                   <div className="icon" aria-hidden="true">🎁</div>
                   <h3>What to Bring</h3>
-                  <p>Placeholder</p>
+                  <p>Nothing, just yourself!</p>
                 </article>
                 <article className="card info">
                   <div className="icon" aria-hidden="true">👗</div>
                   <h3>What to Wear</h3>
-                  <p>To be announced</p>
+                  <p>Anything you are comfortable wearing :D</p>
                 </article>
               </div>
             </section>
@@ -314,36 +321,16 @@ function App() {
                   required
                 />
               </label>
-              <fieldset className="field rsvp-fieldset">
-                <legend>Will you be joining us?</legend>
-                <div className="rsvp-options">
-                  <label className="choice">
-                    <input
-                      type="radio"
-                      name="rsvp-status"
-                      checked={rsvpStatus === 'attending'}
-                      onChange={() => setRsvpStatus('attending')}
-                    />
-                    Yes
-                  </label>
-                  <label className="choice">
-                    <input
-                      type="radio"
-                      name="rsvp-status"
-                      checked={rsvpStatus === 'declined'}
-                      onChange={() => setRsvpStatus('declined')}
-                    />
-                    No
-                  </label>
-                </div>
-              </fieldset>
+              {/* <fieldset className="field rsvp-fieldset">
+
+              </fieldset> */}
               <label className="field">
                 <span>Message (optional)</span>
                 <textarea
                   rows="4"
                   value={rsvpNote}
                   onChange={(event) => setRsvpNote(event.target.value)}
-                  placeholder="Add a note for the family"
+                  placeholder="Add a note or event recommendation for the family"
                 />
               </label>
               <button type="submit" className="btn" disabled={submitting}>

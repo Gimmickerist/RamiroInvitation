@@ -256,6 +256,10 @@
   margin-bottom: 20px;
 }
 
+.poster-download {
+  margin: 0 0 4px 12px;
+}
+
 .rsvp {
   width: min(100%, 760px);
   margin: 0 auto 24px;
@@ -620,6 +624,12 @@ footer span {
   .countdown {
     margin-top: 0;
     margin-bottom: 18px;
+  }
+
+  .poster-download {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto 4px;
   }
 
   .tile {
