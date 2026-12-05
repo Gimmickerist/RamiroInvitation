@@ -9,7 +9,7 @@ const EVENT_HOUR = 11
 const SECTIONS = [
   { id: 'event', label: 'Event', icon: '🎄' },
   { id: 'rsvp', label: 'RSVP', icon: '✉️' },
-  { id: 'family', label: 'Family message', icon: '💌' },
+  // { id: 'family', label: 'Family message', icon: '💌' },
   { id: 'location', label: 'Location', icon: '📍' },
 ]
 const SNOWFLAKES = Array.from({ length: 40 }, (_, i) => ({
@@ -348,7 +348,7 @@ function App() {
             <div className="directions-layout">
               <div className="directions-copy">
                 <span className="location-icon" aria-hidden="true">📍</span>
-                <h3>Talipan, Pagbilao, Quezon</h3>
+                <h3>Mini Family Hall, Talipan, Pagbilao, Quezon</h3>
                 <p>Plan your trip and get directions with Google Maps.</p>
                 <a
                   className="btn"
