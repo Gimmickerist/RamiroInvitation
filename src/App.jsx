@@ -8,7 +8,7 @@ const EVENT_DAY = 25
 const EVENT_HOUR = 11
 const SECTIONS = [
   { id: 'event', label: 'Event', icon: '🎄' },
-  { id: 'rsvp', label: 'RSVP', icon: '✉️' },
+  // { id: 'rsvp', label: 'RSVP', icon: '✉️' },
   // { id: 'family', label: 'Family message', icon: '💌' },
   { id: 'location', label: 'Location', icon: '📍' },
 ]
@@ -200,9 +200,9 @@ function App() {
             Have a <span className="holly">Holly Jolly</span> Ramiro Reunion Christmas Party!
           </h1>
           <p className="date-pill">📅 December 25 &nbsp;•&nbsp; 🕙 11:00 AM</p>
-          <button className="btn hero-rsvp" onClick={() => selectSection('rsvp')}>
+          {/* <button className="btn hero-rsvp" onClick={() => selectSection('rsvp')}>
             RSVP now <span aria-hidden="true">↓</span>
-          </button>
+          </button> */}
         </div>
       </header>
 
@@ -290,7 +290,7 @@ function App() {
           </>
         )}
 
-        {activeSection === 'rsvp' && (
+        {/* {activeSection === 'rsvp' && (
           <section className="card rsvp" aria-labelledby="rsvp-title">
             <div className="section-heading">
               <p className="section-kicker">Let us know</p>
@@ -310,7 +310,7 @@ function App() {
               
               {/* <fieldset className="field rsvp-fieldset">
 
-              </fieldset> */}
+              </fieldset> 
               <button type="submit" className="btn" disabled={submitting}>
                 {submitting ? 'Sending…' : 'Send RSVP'}
               </button>
@@ -326,7 +326,7 @@ function App() {
               )}
             </form>
           </section>
-        )}
+        )}*/}
 
         {activeSection === 'family' && (
           <section className="card welcome" aria-labelledby="welcome-title">
