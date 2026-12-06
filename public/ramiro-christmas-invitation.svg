@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1500" viewBox="0 0 1080 1500" role="img" aria-labelledby="title description">
-  <title id="title">Ramiro Family Christmas Reunion invitation</title>
-  <desc id="description">A festive Christmas invitation for December 25, 2026 at 11 AM at Mini Family Hall, Talipan, Pagbilao, Quezon, with colorful attire.</desc>
+  <title id="title">Domeciano-Lourdes Sumilang Ramiro Family Christmas Reunion invitation</title>
+  <desc id="description">A festive Christmas invitation for December 25, 2026 at 11 AM at Mini Family Hall, Brgy. Talipan, Pagbilao, Quezon, with colorful attire.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="0.9" y2="1">
       <stop offset="0" stop-color="#570e25"/>
@@ -44,14 +44,15 @@
   </g>
 
   <g text-anchor="middle" fill="#fff">
-    <text x="540" y="148" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="8">YOU'RE INVITED</text>
+    <text x="540" y="148" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="8">YOU'RE INVITED</text>
     <path d="M385 177h310" stroke="#ffc83d" stroke-width="2"/>
-    <text x="540" y="238" font-family="Georgia, serif" font-size="40" font-weight="700" fill="#ffc83d">Have a Holly Jolly</text>
-    <text x="540" y="316" font-family="Georgia, serif" font-size="64" font-weight="700">Ramiro Family</text>
-    <text x="540" y="385" font-family="Georgia, serif" font-size="64" font-weight="700">Christmas Reunion</text>
+    <text x="540" y="238" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#ffc83d">Have a Holly Jolly</text>
+    <text x="540" y="291" font-family="Georgia, serif" font-size="62" font-weight="700">Domeciano-Lourdes Sumilang</text>
+    <text x="540" y="348" font-family="Georgia, serif" font-size="62" font-weight="700">Ramiro Family</text>
+    <text x="540" y="409" font-family="Georgia, serif" font-size="62" font-weight="700">Christmas Reunion</text>
   </g>
 
-  <g transform="translate(97 60) scale(0.82)">
+  <g transform="translate(97 90) scale(0.82)">
     <path d="M540 430l18 37 41 6-30 29 7 42-36-20-36 20 7-42-30-29 41-6z" fill="#ffc83d" filter="url(#glow)"/>
     <path d="M540 500 410 668h84l-136 157h364L586 668h84z" fill="url(#tree)" stroke="#8bd4aa" stroke-width="3" stroke-linejoin="round"/>
     <path d="M540 500 410 668h84l-136 157h364L586 668h84z" fill="none" stroke="#ffc83d" stroke-width="4" stroke-linejoin="round" opacity=".86"/>
@@ -68,16 +69,16 @@
   </g>
 
   <g transform="translate(0 -45)">
-    <text x="540" y="917" text-anchor="middle" fill="#ffc83d" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="6">LET'S CELEBRATE TOGETHER</text>
-    <text x="540" y="975" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-size="52" font-weight="700">DECEMBER 25, 2026</text>
-    <text x="540" y="1025" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="3">11:00 AM</text>
+    <text x="540" y="917" text-anchor="middle" fill="#ffc83d" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="6">LET'S CELEBRATE TOGETHER</text>
+    <text x="540" y="975" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-size="54" font-weight="700">DECEMBER 25, 2026</text>
+    <text x="540" y="1025" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="3">11:00 AM</text>
     <rect x="216" y="1057" width="648" height="2" fill="#ffc83d" opacity=".75"/>
-    <text x="540" y="1101" text-anchor="middle" fill="#ffc83d" font-family="Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="2">LOCATION</text>
-    <text x="540" y="1150" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="40" font-weight="700">Mini Family Hall,</text>
-    <text x="540" y="1200" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="40" font-weight="700">Talipan, Pagbilao, Quezon</text>
+    <text x="540" y="1101" text-anchor="middle" fill="#ffc83d" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="2">LOCATION</text>
+    <text x="540" y="1150" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="42" font-weight="700">Mini Family Hall,</text>
+    <text x="540" y="1200" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="38" font-weight="700">Brgy. Talipan, Pagbilao, Quezon</text>
     <path d="M160 1224h760" stroke="#ffc83d" stroke-width="2" opacity=".75"/>
-    <text x="540" y="1280" text-anchor="middle" fill="#ffc83d" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="1">WHAT TO WEAR (ANY OF THESE)</text>
-    <text x="540" y="1334" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="1">BLUE  |  RED  |  GREEN  |  YELLOW  |  VIOLET</text>
-    <text x="540" y="1405" text-anchor="middle" fill="#ffc83d" font-family="Georgia, serif" font-size="32" font-style="italic">Maligayang Pasko!</text>
+    <text x="540" y="1280" text-anchor="middle" fill="#ffc83d" font-family="Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="1">WHAT TO WEAR (ANY OF THESE COLORS)</text>
+    <text x="540" y="1334" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="1">BLUE  |  RED  |  GREEN  |  YELLOW</text>
+    <text x="540" y="1405" text-anchor="middle" fill="#ffc83d" font-family="Georgia, serif" font-size="34" font-style="italic">Maligayang Pasko!</text>
   </g>
 </svg>

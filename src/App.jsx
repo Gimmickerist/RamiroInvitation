@@ -283,7 +283,7 @@ function App() {
                 <article className="card info">
                   <div className="icon" aria-hidden="true">👗</div>
                   <h3>What to Wear</h3>
-                  <p>Any of these: Blue, Red, Green, Yellow, Violet :D</p>
+                  <p>Any of these colors: Blue, Red, Green, Yellow :D</p>
                 </article>
               </div>
             </section>
@@ -348,7 +348,7 @@ function App() {
             <div className="directions-layout">
               <div className="directions-copy">
                 <span className="location-icon" aria-hidden="true">📍</span>
-                <h3>Mini Family Hall, Talipan, Pagbilao, Quezon</h3>
+                <h3>Mini Family Hall, Brgy. Talipan, Pagbilao, Quezon</h3>
                 <p>Plan your trip and get directions with Google Maps.</p>
                 <a
                   className="btn"
@@ -374,7 +374,7 @@ function App() {
               <figure className="map-frame landmark-map">
                 <img
                   src="/location-map-guide.png"
-                  alt="Map guide showing the reunion area in Talipan, Pagbilao, and nearby landmarks"
+                  alt="Map guide showing the reunion area in Brgy. Talipan, Pagbilao, and nearby landmarks"
                 />
                 <figcaption>🎄 Use these familiar places to find your way</figcaption>
               </figure>
