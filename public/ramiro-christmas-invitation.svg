@@ -3,10 +3,14 @@
   <desc id="description">A festive Christmas invitation for December 25, 2026 at 11 AM at Mini Family Hall, Talipan, Pagbilao, Quezon, with colorful attire.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="0.9" y2="1">
-      <stop offset="0" stop-color="#0b2a5b"/>
-      <stop offset="0.55" stop-color="#1457b8"/>
-      <stop offset="1" stop-color="#08234b"/>
+      <stop offset="0" stop-color="#570e25"/>
+      <stop offset="0.52" stop-color="#a51f39"/>
+      <stop offset="1" stop-color="#4a0b20"/>
     </linearGradient>
+    <radialGradient id="ambient" cx="50%" cy="39%" r="62%">
+      <stop offset="0" stop-color="#f36a58" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#f36a58" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="tree" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#2aa17b"/>
       <stop offset="1" stop-color="#11634f"/>
@@ -21,6 +25,7 @@
   </defs>
 
   <rect width="1080" height="1500" fill="url(#background)"/>
+  <rect width="1080" height="1500" fill="url(#ambient)"/>
   <circle cx="540" cy="555" r="340" fill="#ffffff" opacity=".035"/>
   <circle cx="540" cy="555" r="285" fill="none" stroke="#ffc83d" stroke-width="2" opacity=".24"/>
   <rect x="34" y="34" width="1012" height="1432" rx="28" fill="none" stroke="#ffc83d" stroke-width="3"/>
@@ -71,8 +76,8 @@
     <text x="540" y="1150" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="40" font-weight="700">Mini Family Hall,</text>
     <text x="540" y="1200" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="40" font-weight="700">Talipan, Pagbilao, Quezon</text>
     <path d="M160 1224h760" stroke="#ffc83d" stroke-width="2" opacity=".75"/>
-    <text x="540" y="1280" text-anchor="middle" fill="#ffc83d" font-family="Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="2">WHAT TO WEAR</text>
-    <text x="540" y="1335" text-anchor="middle" fill="#dcecff" font-family="Arial, sans-serif" font-size="40">BLUE • RED • GREEN • YELLOW • VIOLET</text>
+    <text x="540" y="1280" text-anchor="middle" fill="#ffc83d" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="1">WHAT TO WEAR (ANY OF THESE)</text>
+    <text x="540" y="1334" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="1">BLUE  |  RED  |  GREEN  |  YELLOW  |  VIOLET</text>
     <text x="540" y="1405" text-anchor="middle" fill="#ffc83d" font-family="Georgia, serif" font-size="32" font-style="italic">Maligayang Pasko!</text>
   </g>
 </svg>
