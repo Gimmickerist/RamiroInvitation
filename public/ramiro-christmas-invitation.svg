@@ -47,12 +47,12 @@
     <text x="540" y="148" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="8">YOU'RE INVITED</text>
     <path d="M385 177h310" stroke="#ffc83d" stroke-width="2"/>
     <text x="540" y="238" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#ffc83d">Have a Holly Jolly</text>
-    <text x="540" y="291" font-family="Georgia, serif" font-size="62" font-weight="700">Domeciano-Lourdes Sumilang</text>
-    <text x="540" y="348" font-family="Georgia, serif" font-size="62" font-weight="700">Ramiro Family</text>
-    <text x="540" y="409" font-family="Georgia, serif" font-size="62" font-weight="700">Christmas Reunion</text>
+    <text x="540" y="306" font-family="Georgia, serif" font-size="62" font-weight="700">Domeciano-Lourdes Sumilang</text>
+    <text x="540" y="378" font-family="Georgia, serif" font-size="62" font-weight="700">Ramiro Family</text>
+    <text x="540" y="450" font-family="Georgia, serif" font-size="62" font-weight="700">Christmas Reunion</text>
   </g>
 
-  <g transform="translate(97 90) scale(0.82)">
+  <g transform="translate(97 125) scale(0.82)">
     <path d="M540 430l18 37 41 6-30 29 7 42-36-20-36 20 7-42-30-29 41-6z" fill="#ffc83d" filter="url(#glow)"/>
     <path d="M540 500 410 668h84l-136 157h364L586 668h84z" fill="url(#tree)" stroke="#8bd4aa" stroke-width="3" stroke-linejoin="round"/>
     <path d="M540 500 410 668h84l-136 157h364L586 668h84z" fill="none" stroke="#ffc83d" stroke-width="4" stroke-linejoin="round" opacity=".86"/>
@@ -68,7 +68,7 @@
     </g>
   </g>
 
-  <g transform="translate(0 -45)">
+  <g transform="translate(0 -20)">
     <text x="540" y="917" text-anchor="middle" fill="#ffc83d" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="6">LET'S CELEBRATE TOGETHER</text>
     <text x="540" y="975" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-size="54" font-weight="700">DECEMBER 25, 2026</text>
     <text x="540" y="1025" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="3">11:00 AM</text>

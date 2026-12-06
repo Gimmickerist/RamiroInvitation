@@ -96,14 +96,14 @@ function downloadCalendar() {
   const ics = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Ramiro Reunion//EN',
+    'PRODID:-//Domeciano-Lourdes Sumilang Ramiro Reunion//EN',
     'BEGIN:VEVENT',
     `UID:ramiro-reunion-${t.getFullYear()}@invite`,
     `DTSTAMP:${fmt(new Date())}`,
     `DTSTART:${fmt(t)}`,
     `DTEND:${fmt(end)}`,
-    'SUMMARY:Have a Holly Jolly Ramiro Reunion Christmas Party!',
-    'DESCRIPTION:Ramiro family reunion Christmas celebration!',
+    'SUMMARY:Have a Holly Jolly Domeciano-Lourdes Sumilang Ramiro Reunion Christmas Party!',
+    'DESCRIPTION:Domeciano-Lourdes Sumilang Ramiro family reunion Christmas celebration!',
     'END:VEVENT',
     'END:VCALENDAR',
   ].join('\r\n')
@@ -197,7 +197,7 @@ function App() {
         <div className="hero-content">
           <p className="eyebrow">🎄 You're Invited 🎄</p>
           <h1>
-            Have a <span className="holly">Holly Jolly</span> Ramiro Reunion Christmas Party!
+            Have a <span className="holly">Holly Jolly</span> Domeciano-Lourdes Sumilang Ramiro Reunion Christmas Party!
           </h1>
           <p className="date-pill">📅 December 25 &nbsp;•&nbsp; 🕙 11:00 AM</p>
           {/* <button className="btn hero-rsvp" onClick={() => selectSection('rsvp')}>
